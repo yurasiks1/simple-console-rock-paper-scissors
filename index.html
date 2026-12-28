@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Вгадай число</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Вгадай число</h1>
+    <p class="subtitle">Я загадав число від 1 до 100. У тебе 10 спроб.</p>
+
+    <div class="input-row">
+      <input type="text" id="guess-input" placeholder="Введіть число">
+      <button id="submit-btn">Вгадати</button>
+      <button id="reset-btn">Скинути</button>
+    </div>
+
+    <!-- сюди JS писатиме підказки і результат -->
+    <p id="result"></p>
+    <p id="attempts"></p>
+  </div>
+
+</body>
+</html>

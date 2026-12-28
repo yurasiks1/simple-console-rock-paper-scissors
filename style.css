@@ -1,0 +1,101 @@
+/* Загальні налаштування сторінки */
+* {
+  box-sizing: border-box;   /* padding не роздуває ширину елементів */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;                  /* мінімум на весь екран */
+  display: flex;
+  justify-content: center;            /* горизонтально по центру */
+  align-items: center;                /* вертикально по центру */
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Картка по центру */
+.box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: #777;
+  margin: 0 0 24px;
+}
+
+/* Рядок: інпут + кнопки */
+.input-row {
+  display: flex;
+  gap: 8px;               /* відстань між елементами */
+}
+
+#guess-input {
+  flex: 1;                /* інпут займає все вільне місце */
+  padding: 10px 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;          /* прибираємо стандартну обводку */
+}
+
+#guess-input:focus {
+  border-color: #667eea;  /* підсвітка при кліку в поле */
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.1s;   /* плавність при натисканні */
+}
+
+button:hover {
+  transform: translateY(-2px);  /* кнопка трохи "підстрибує" */
+}
+
+#submit-btn {
+  background: #667eea;
+}
+
+#reset-btn {
+  background: #999;
+}
+
+/* Повідомлення */
+#result {
+  margin: 24px 0 4px;
+  font-size: 18px;
+  font-weight: 600;
+  min-height: 24px;       /* щоб блок не стрибав, коли порожній */
+}
+
+/* Різні кольори для різних станів (класи вішаємо з JS) */
+#result.error {
+  color: #e74c3c;
+}
+
+#result.hint {
+  color: #f39c12;
+}
+
+#result.win {
+  color: #27ae60;
+}
+
+#attempts {
+  color: #aaa;
+  margin: 0;
+}
